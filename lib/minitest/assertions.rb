@@ -19,6 +19,7 @@ module Minitest
     def UNDEFINED.inspect # :nodoc:
       "UNDEFINED" # again with the rdoc bugs... :(
     end
+    UNDEFINED.freeze
 
     ##
     # Returns the diff command to use in #diff. Tries to intelligently

@@ -518,7 +518,7 @@ module Minitest
       on_signal ::Minitest.info_signal, @_info_handler, &block
     end
 
-    SIGNALS = Signal.list # :nodoc:
+    SIGNALS = Signal.list.freeze # :nodoc:
 
     def self.on_signal name, action # :nodoc:
       supported = SIGNALS[name]
