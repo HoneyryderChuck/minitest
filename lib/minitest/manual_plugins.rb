@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 #
 # See the functionality in Minitest#load
 #

@@ -1,4 +1,5 @@
 #!/usr/bin/env -S ruby
+# frozen_string_literal: true
 
 # :stopdoc:
 

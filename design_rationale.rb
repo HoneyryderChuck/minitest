@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 # Specs:                               # Equivalent Unit Tests:
 ###############################################################################
 describe Thingy do                     # class TestThingy < Minitest::Test

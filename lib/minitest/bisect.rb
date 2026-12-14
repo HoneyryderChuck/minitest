@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 require_relative "find_minimal_combination"
 require_relative "server"
 require "shellwords"

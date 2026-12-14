@@ -1,4 +1,5 @@
 #!/usr/bin/ruby -w
+# frozen_string_literal: true
 
 ##
 # Finds the minimal combination of a collection of items that satisfy

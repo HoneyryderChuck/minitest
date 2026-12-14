@@ -1,3 +1,5 @@
+# frozen_string_literal: true
+
 $LOAD_PATH.unshift "test", "lib", "."
 
 require "simplecov" if ENV["MT_COV"] || ARGV.delete("--simplecov")
