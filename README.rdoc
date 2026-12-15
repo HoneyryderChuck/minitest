@@ -259,7 +259,8 @@ There are a bunch of variables you can supply to rake to modify the run.
     I             :: -i: Tests to include (alias for N).
     X             :: -x: Tests to exclude (string or /regexp/).
     A             :: Any extra arguments. Honors shell quoting.
-    MT_CPU        :: How many threads to use for parallel test runs.
+    MT_CPU        :: How many threads (or Ractors) to use for parallel test runs.
+    MT_RACTOR     :: Run parallel tests in Ractors instead of threads (ruby 4.0+).
     SEED          :: -s --seed Sets random seed.
     TESTOPTS      :: Deprecated, same as A.
     FILTER        :: Deprecated, same as A.
